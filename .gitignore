@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/app.db*
+data/index/
+data/uploads/
+data/eval_runs/
+.pytest_cache/
+.DS_Store
+.env.*
+!.env.example
+*.log
+.cache/
+models/
+*.zip

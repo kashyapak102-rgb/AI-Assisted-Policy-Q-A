@@ -1,0 +1,19 @@
+Title: Acme Leave Policy
+Version: 1.2
+Effective date: 2025-02-01
+SYNTHETIC DOCUMENT for the HCLTech hackathon demo. Acme Corp is a fictional company.
+
+1. Annual Leave
+Full-time employees receive 24 days of paid annual leave per calendar year.
+Up to 10 unused days may be carried over to the next calendar year; any remaining days lapse on 31 March.
+
+2. Sick Leave
+Employees receive 12 days of paid sick leave per calendar year.
+A medical certificate is required for sick leave longer than 2 consecutive days.
+
+3. Parental Leave
+Birth parents receive 26 weeks of paid parental leave.
+Non-birth parents receive 6 weeks of paid parental leave, to be taken within 12 months of the birth or adoption.
+
+4. Requesting Leave
+Annual leave must be requested in the HR system at least 14 days in advance for absences longer than 3 days.

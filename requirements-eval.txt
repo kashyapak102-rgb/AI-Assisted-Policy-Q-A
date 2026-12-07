@@ -1,0 +1,4 @@
+# Optional: Ragas metrics for the evaluation harness (python -m eval.run_eval --ragas)
+-r requirements.txt
+ragas>=0.2
+langchain-openai>=0.1

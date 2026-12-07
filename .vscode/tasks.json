@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run tests",
+      "type": "shell",
+      "command": ".venv/bin/python -m pytest -q",
+      "windows": { "command": ".\\.venv\\Scripts\\python.exe -m pytest -q" },
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run evaluation",
+      "type": "shell",
+      "command": ".venv/bin/python -m eval.run_eval",
+      "windows": { "command": ".\\.venv\\Scripts\\python.exe -m eval.run_eval" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Check setup (doctor)",
+      "type": "shell",
+      "command": ".venv/bin/python -m scripts.doctor",
+      "windows": { "command": ".\\.venv\\Scripts\\python.exe -m scripts.doctor" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Reset and re-seed demo data",
+      "type": "shell",
+      "command": ".venv/bin/python -m scripts.seed --reset",
+      "windows": { "command": ".\\.venv\\Scripts\\python.exe -m scripts.seed --reset" },
+      "problemMatcher": []
+    }
+  ]
+}
